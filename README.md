@@ -44,7 +44,6 @@ python weather_etl.py
 * Data Processing
 
 ## Author
-Rakshitha B
-rakshitha.raksh.b@gmail.com
+
 
 Rakshitha B
